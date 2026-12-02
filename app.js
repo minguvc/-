@@ -723,8 +723,8 @@
     ["포트폴리오·진로정보", ["포트폴리오", "진로가이드", "진로리스트"]],
   ];
   function viewERD() {
-    return top("E-R 다이어그램", "Chen 표기법 ERD — 이미지를 클릭하면 확대됩니다.", `<a class="btn" href="assets/erd.png" target="_blank" rel="noopener">원본 이미지 열기</a>`) +
-      `<div class="erd-box ${ui.erdZoom ? "zoom" : ""}" id="erd-box"><img src="assets/erd.png" alt="졸업관리 통합 서비스 E-R 다이어그램"></div>
+    return top("E-R 다이어그램", "Chen 표기법 ERD — 이미지를 클릭하면 확대됩니다.", `<a class="btn" href="erd.png" target="_blank" rel="noopener">원본 이미지 열기</a>`) +
+      `<div class="erd-box ${ui.erdZoom ? "zoom" : ""}" id="erd-box"><img src="erd.png" alt="졸업관리 통합 서비스 E-R 다이어그램"></div>
       <div class="grid g3 mt">${ERD_GROUPS.map(([g, ts]) => `<div class="card"><h3>${esc(g)}</h3>${ts.map((t) =>
         `<div class="row small" style="padding:4px 0;border-bottom:1px dashed var(--line)"><button class="link" data-goto-table="${t}">${esc(t === "기관" ? "기업·기관" : t === "강의편성" ? "전공별 강의 편성" : t)}</button><span class="spacer"></span><span class="faint num">${DB.all(t).length}행</span></div>`).join("")}</div>`).join("")}</div>`;
   }
